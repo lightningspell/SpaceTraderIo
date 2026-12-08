@@ -42,6 +42,7 @@ def api_request(method, path, token=None, **kwargs):
         _type_: json of the Api-Response
     """
     headers = kwargs.pop("headers", {})
+    
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
@@ -51,7 +52,7 @@ def api_request(method, path, token=None, **kwargs):
             method, f"{BASE_URL}{path}",
             headers=headers, timeout=TIMEOUT, **kwargs
         )
-        if response. status_code == 429:
+        if response.status_code == 429:
             wait = float(response.headers.get("Retry-After", 2 ** attempt))
             time.sleep(wait)
             continue

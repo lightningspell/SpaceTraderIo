@@ -50,6 +50,7 @@ def insert_spacereset(spacereset: SpaceReset):
             "end_time": spacereset.ended_at,
             "api_version": spacereset.api_version
         })
+        
         connection.commit()
         print("Successfully inserted space reset into the database.")
         connection.close()
@@ -512,9 +513,9 @@ def insert_agent_state(reset_id: int, agent_symbol: str, agent_credits: int, shi
         connection.commit()
         connection.close()
     except errors.IntegrityError as e:
-            if connection:
-                connection.close()
-            print(f"Integrity Error inserting into agent_state {e}")
+        if connection:
+            connection.close()
+        print(f"Integrity Error inserting into agent_state {e}")
 
     except Exception as e:
         if connection:

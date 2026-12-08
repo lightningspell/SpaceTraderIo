@@ -219,7 +219,6 @@ def get_all_system(agent_token = os.getenv("SPACETRADER_ACCOUNT_KEY"), db_insert
             if db_insert:
                 get_all_waypoints_in_system(system.symbol, agent_token, True, reset_id.reset_id)
 
-
             systems.append(system)
     return systems
 
@@ -234,18 +233,21 @@ def get_all_waypoints_in_system(system_symbol: str, agent_token : str, db_insert
         for waypoint in body["data"]:
             way = Waypoint(reset_id, waypoint["symbol"], system_symbol,
                             waypoint["type"], waypoint["x"], waypoint["y"], waypoint["orbitals"])
-            way.insert_into_db()
-            for orbital in waypoint["orbitals"]:
-                db_handler.insert_orbital(waypoint["symbol"],
-                                        orbital["symbol"], reset_id)
+            if db_insert:
+                way.insert_into_db()
+                for orbital in waypoint["orbitals"]:
+                    db_handler.insert_orbital(waypoint["symbol"],
+                                            orbital["symbol"], reset_id)
             for trait in waypoint["traits"]:
-                if db_handler.check_waypoint_trait(trait["symbol"]) is False:
+                if db_insert and db_handler.check_waypoint_trait(trait["symbol"]) is False:
                     db_handler.insert_waypoint_trait(trait["symbol"], trait["name"], trait["description"])
-                db_handler.insert_waypoint_trait_link(way.symbol, trait["symbol"], reset_id)
+                if db_insert:
+                    db_handler.insert_waypoint_trait_link(way.symbol, trait["symbol"], reset_id)
             for modifier in waypoint["modifiers"]:
-                if db_handler.check_waypoint_trait(modifier["symbol"]) is False:
+                if db_insert and db_handler.check_waypoint_trait(modifier["symbol"]) is False:
                     db_handler.insert_waypoint_trait(modifier["symbol"], modifier["name"], modifier["description"])
-                db_handler.insert_waypoint_trait_link(way.symbol, modifier["symbol"], reset_id)
+                if db_insert:
+                    db_handler.insert_waypoint_trait_link(way.symbol, modifier["symbol"], reset_id)
             ways.append(way)
         return ways
 
