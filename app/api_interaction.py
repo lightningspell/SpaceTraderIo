@@ -96,9 +96,9 @@ def get_all_factions(account_token: str = os.getenv("SPACETRADER_ACCOUNT_KEY"), 
                            faction['description'], faction['headquarters'], faction['isRecruiting'])
             if db_insert:
                 db_handler.insert_faction(fact)
-            
             res.append(fact)
         return res
+
     except Exception as e:
         print(f"Error retrieving factions from the SpaceTraders API: {e}")
 
