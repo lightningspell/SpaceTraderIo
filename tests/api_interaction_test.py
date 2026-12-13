@@ -52,6 +52,7 @@ EXPECTED_FACTIONS = [
     space_trader_classes.Faction(reset_id=1, symbol='AEGIS', name='Aegis Collective', description='The Aegis Collective is a group of fortified settlements united under a common goal: survival. They focus on defensive strategies and are known to be exceptionally self-sufficient. Despite their somewhat closed-off nature, they are always willing to take in those who need protection.', hq_waypoint='X1-UG23', is_recruiting=True),
     space_trader_classes.Faction(reset_id=1, symbol='UNITED', name='United Independent Settlements', description='The United Independent Settlements is a loose coalition of small settlements and outposts that have joined together for mutual support and protection, working to defend their independence against larger factions and protect their way of life.', hq_waypoint='X1-PN28', is_recruiting=True),
 ]
+API_Waypoint = {'data': {'symbol': 'X1-DU81-BX1X', 'type': 'GAS_GIANT', 'systemSymbol': 'X1-DU81', 'x': 3, 'y': -17, 'orbitals': [{'symbol': 'X1-DU81-XC2X'}, {'symbol': 'X1-DU81-BX3F'}, {'symbol': 'X1-DU81-CB4E'}, {'symbol': 'X1-DU81-ZE5Z'}], 'traits': [{'symbol': 'UNCHARTED', 'name': 'Uncharted', 'description': 'An unexplored region of space, full of potential discoveries and hidden dangers.'}], 'isUnderConstruction': False, 'modifiers': []}}
 
 # defines the test cases of the fowlings test function (uses parameters)
 @pytest.mark.parametrize(
@@ -68,15 +69,15 @@ EXPECTED_FACTIONS = [
 @patch("api_interaction.api_request")
 
 #defines test function
-def test_create_agent(mock_api, mock_db, response, correct_response_type, correct_response_value):
+def test_create_agent(mock_api: MagicMock, mock_db: MagicMock, response: dict | ApiError, correct_response_type: type, correct_response_value: space_trader_classes.Agent | None):
     """tests the create Agent function of the API
 
     Args:
-        mock_api (_type_): the mocked API interface
-        mock_db (_type_): mocked Database interface
-        response (_type_): orginal response of the API
-        correct_response_type (_type_): the correct type
-        correct_response_value (_type_): the corrct value
+        mock_api (MagicMock): the mocked API interface
+        mock_db (MagicMock): mocked Database interface
+        response (dict | ApiError): orginal response of the API
+        correct_response_type (type): the correct type
+        correct_response_value (space_trader_classes.Agent | None): the corrct value
     """
     # Get type of API Response (Exception?) and configures mocks
     if isinstance(response, Exception):
@@ -106,14 +107,14 @@ def test_create_agent(mock_api, mock_db, response, correct_response_type, correc
 )
 
 @patch("api_interaction.api_request")
-def test_get_reset_info(mock_api, response, correct_response_type, correct_response_value):
+def test_get_reset_info(mock_api: MagicMock, response: dict | ApiError, correct_response_type: type, correct_response_value: space_trader_classes.SpaceReset | None):
     """function to test the get reset_info function of the API
 
     Args:
-        mock_api (_type_): mocked API interface
-        response (_type_): orginal API response
-        correct_response_type (_type_): the correct type
-        correct_response_value (_type_): the corrct value
+        mock_api (MagicMock): mocked API interface
+        response (dict | ApiError): orginal API response
+        correct_response_type (type): the correct type
+        correct_response_value (space_trader_classes.SpaceReset | None): the corrct value
     """
     # Get type of API Response (Exception?) and configures mocks
     if isinstance(response, Exception):
@@ -142,7 +143,16 @@ def test_get_reset_info(mock_api, response, correct_response_type, correct_respo
 
 @patch("database_handler.current_reset")
 @patch("api_interaction.api_request")
-def test_get_all_factions(mock_api, mock_db, response, correct_response_type, correct_response_value):
+def test_get_all_factions(mock_api: MagicMock, mock_db: MagicMock, response: dict | ApiError, correct_response_type: type, correct_response_value: list | None):
+    """function to test the get_all_factions function of the API
+
+    Args:
+        mock_api (MagicMock): mocked API interface
+        mock_api (MagicMock): mockes DB interface
+        response (dict | ApiError): orginal API response
+        correct_response_type (type): the correct type
+        correct_response_value (list | None): the corrct value
+    """
     if isinstance(response, Exception):
         mock_api.side_effect = response
     else:
@@ -159,4 +169,40 @@ def test_get_all_factions(mock_api, mock_db, response, correct_response_type, co
     else:
         assert list(map(vars, res)) == list(map(vars, correct_response_value))
 
-        
+
+@pytest.mark.parametrize(
+    "response, correct_response_type, correct_response_value",
+    [
+        (API_Waypoint, space_trader_classes.Waypoint, space_trader_classes.Waypoint(1, "X1-DU81-BX1X", "X1-DU81", "GAS_GIANT", 3, -17, "[{'symbol': 'X1-DU81-XC2X'}, {'symbol': 'X1-DU81-BX3F'}, {'symbol': 'X1-DU81-CB4E'}, {'symbol': 'X1-DU81-ZE5Z'}]")),
+        (ApiError(500, "test1"), type(None), None),
+    ],
+    ids=["correct", "API ERROR"],
+)
+@patch("database_handler.current_reset")
+@patch("api_interaction.api_request")
+
+def test_get_waypoint(mock_api: MagicMock, mock_db: MagicMock, response: dict | ApiError, correct_response_type: type, correct_response_value: space_trader_classes.Waypoint | None):
+    """function to test the get_waypoint function of the API
+
+    Args:
+        mock_api (MagicMock): mocked API interface
+        mock_api (MagicMock): mockes DB interface
+        response (dict | ApiError): orginal API response
+        correct_response_type (type): the correct type
+        correct_response_value (space_trader_classes.Waypoint | None): the corrct value
+    """
+    if isinstance(response, Exception):
+        mock_api.side_effect = response
+    else:
+        mock_api.return_value = response
+
+    mock_db.return_value = space_trader_classes.SpaceReset(1, "2026-11-01 00:00:00+00", "2026-11-08 13:00:00+00", "v2.3.0")
+
+    res = api_interaction.get_waypoint("X1-DU81-BX1X")
+
+    # check results of the test
+    assert isinstance(res, correct_response_type)
+    if correct_response_value is None:
+        assert res is None
+    else:
+        assert vars(res) == vars(correct_response_value)
