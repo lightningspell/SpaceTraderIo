@@ -53,7 +53,7 @@ EXPECTED_FACTIONS = [
     space_trader_classes.Faction(reset_id=1, symbol='UNITED', name='United Independent Settlements', description='The United Independent Settlements is a loose coalition of small settlements and outposts that have joined together for mutual support and protection, working to defend their independence against larger factions and protect their way of life.', hq_waypoint='X1-PN28', is_recruiting=True),
 ]
 API_Waypoint = {'data': {'symbol': 'X1-DU81-BX1X', 'type': 'GAS_GIANT', 'systemSymbol': 'X1-DU81', 'x': 3, 'y': -17, 'orbitals': [{'symbol': 'X1-DU81-XC2X'}, {'symbol': 'X1-DU81-BX3F'}, {'symbol': 'X1-DU81-CB4E'}, {'symbol': 'X1-DU81-ZE5Z'}], 'traits': [{'symbol': 'UNCHARTED', 'name': 'Uncharted', 'description': 'An unexplored region of space, full of potential discoveries and hidden dangers.'}], 'isUnderConstruction': False, 'modifiers': []}}
-
+API_Sytem = {'data': {'symbol': 'X1-DU81', 'sectorSymbol': 'X1', 'type': 'BLUE_STAR', 'x': 2509, 'y': -1272, 'waypoints': [{'symbol': 'X1-DU81-BX1X', 'type': 'GAS_GIANT', 'x': 3, 'y': -17, 'orbitals': [{'symbol': 'X1-DU81-XC2X'}, {'symbol': 'X1-DU81-BX3F'}, {'symbol': 'X1-DU81-CB4E'}, {'symbol': 'X1-DU81-ZE5Z'}]}, {'symbol': 'X1-DU81-AE6C', 'type': 'GAS_GIANT', 'x': 8, 'y': -40, 'orbitals': [{'symbol': 'X1-DU81-DZ7C'}, {'symbol': 'X1-DU81-XD8A'}]}, {'symbol': 'X1-DU81-XX9Z', 'type': 'GAS_GIANT', 'x': -124, 'y': 392, 'orbitals': [{'symbol': 'X1-DU81-X10X'}, {'symbol': 'X1-DU81-A11D'}, {'symbol': 'X1-DU81-A12F'}]}, {'symbol': 'X1-DU81-D13B', 'type': 'JUMP_GATE', 'x': 406, 'y': 197, 'orbitals': []}, {'symbol': 'X1-DU81-D14A', 'type': 'FUEL_STATION', 'x': 209, 'y': 101, 'orbitals': []}, {'symbol': 'X1-DU81-B15A', 'type': 'ASTEROID', 'x': -122, 'y': 361, 'orbitals': []}, {'symbol': 'X1-DU81-X16X', 'type': 'ASTEROID', 'x': -140, 'y': 295, 'orbitals': []}, {'symbol': 'X1-DU81-E17X', 'type': 'ASTEROID', 'x': -179, 'y': 297, 'orbitals': []}, {'symbol': 'X1-DU81-E18B', 'type': 'ASTEROID', 'x': -311, 'y': 173, 'orbitals': []}, {'symbol': 'X1-DU81-C19E', 'type': 'ASTEROID', 'x': -324, 'y': 214, 'orbitals': []}, {'symbol': 'X1-DU81-B20Z', 'type': 'ASTEROID', 'x': -289, 'y': -183, 'orbitals': []}, {'symbol': 'X1-DU81-Z21D', 'type': 'ASTEROID', 'x': -373, 'y': -43, 'orbitals': []}, {'symbol': 'X1-DU81-D22F', 'type': 'ASTEROID', 'x': -317, 'y': -97, 'orbitals': []}, {'symbol': 'X1-DU81-C23E', 'type': 'ASTEROID', 'x': -176, 'y': -334, 'orbitals': []}, {'symbol': 'X1-DU81-D24A', 'type': 'ASTEROID', 'x': 85, 'y': -332, 'orbitals': []}, {'symbol': 'X1-DU81-E25C', 'type': 'ASTEROID', 'x': 298, 'y': -154, 'orbitals': []}, {'symbol': 'X1-DU81-E26A', 'type': 'ASTEROID', 'x': 252, 'y': -245, 'orbitals': []}, {'symbol': 'X1-DU81-E27Z', 'type': 'ASTEROID', 'x': 178, 'y': -257, 'orbitals': []}, {'symbol': 'X1-DU81-A28A', 'type': 'ASTEROID', 'x': 291, 'y': -197, 'orbitals': []}, {'symbol': 'X1-DU81-Z29F', 'type': 'ASTEROID', 'x': 341, 'y': -45, 'orbitals': []}, {'symbol': 'X1-DU81-X30D', 'type': 'ASTEROID', 'x': 283, 'y': -170, 'orbitals': []}, {'symbol': 'X1-DU81-C31A', 'type': 'ASTEROID', 'x': 348, 'y': -159, 'orbitals': []}, {'symbol': 'X1-DU81-E32X', 'type': 'ASTEROID', 'x': 262, 'y': 243, 'orbitals': []}, {'symbol': 'X1-DU81-D33A', 'type': 'ASTEROID', 'x': 197, 'y': 274, 'orbitals': []}, {'symbol': 'X1-DU81-Z34Z', 'type': 'ASTEROID', 'x': -23, 'y': 311, 'orbitals': []}, {'symbol': 'X1-DU81-D35A', 'type': 'ASTEROID', 'x': -106, 'y': 342, 'orbitals': []}, {'symbol': 'X1-DU81-D36X', 'type': 'FUEL_STATION', 'x': -88, 'y': 181, 'orbitals': []}, {'symbol': 'X1-DU81-Z37C', 'type': 'ASTEROID_BASE', 'x': -189, 'y': 233, 'orbitals': []}, {'symbol': 'X1-DU81-C38D', 'type': 'FUEL_STATION', 'x': 197, 'y': -29, 'orbitals': []}, {'symbol': 'X1-DU81-Z39E', 'type': 'ASTEROID_BASE', 'x': 299, 'y': 7, 'orbitals': []}, {'symbol': 'X1-DU81-XC2X', 'type': 'MOON', 'x': 3, 'y': -17, 'orbitals': [], 'orbits': 'X1-DU81-BX1X'}, {'symbol': 'X1-DU81-BX3F', 'type': 'MOON', 'x': 3, 'y': -17, 'orbitals': [], 'orbits': 'X1-DU81-BX1X'}, {'symbol': 'X1-DU81-CB4E', 'type': 'MOON', 'x': 3, 'y': -17, 'orbitals': [], 'orbits': 'X1-DU81-BX1X'}, {'symbol': 'X1-DU81-ZE5Z', 'type': 'MOON', 'x': 3, 'y': -17, 'orbitals': [], 'orbits': 'X1-DU81-BX1X'}, {'symbol': 'X1-DU81-DZ7C', 'type': 'ORBITAL_STATION', 'x': 8, 'y': -40, 'orbitals': [], 'orbits': 'X1-DU81-AE6C'}, {'symbol': 'X1-DU81-XD8A', 'type': 'ORBITAL_STATION', 'x': 8, 'y': -40, 'orbitals': [], 'orbits': 'X1-DU81-AE6C'}, {'symbol': 'X1-DU81-X10X', 'type': 'ORBITAL_STATION', 'x': -124, 'y': 392, 'orbitals': [], 'orbits': 'X1-DU81-XX9Z'}, {'symbol': 'X1-DU81-A11D', 'type': 'MOON', 'x': -124, 'y': 392, 'orbitals': [], 'orbits': 'X1-DU81-XX9Z'}, {'symbol': 'X1-DU81-A12F', 'type': 'MOON', 'x': -124, 'y': 392, 'orbitals': [], 'orbits': 'X1-DU81-XX9Z'}], 'factions': [], 'constellation': 'Musca', 'name': 'Acamar'}}
 # defines the test cases of the fowlings test function (uses parameters)
 @pytest.mark.parametrize(
     "response, correct_response_type, correct_response_value",
@@ -178,9 +178,9 @@ def test_get_all_factions(mock_api: MagicMock, mock_db: MagicMock, response: dic
     ],
     ids=["correct", "API ERROR"],
 )
+
 @patch("database_handler.current_reset")
 @patch("api_interaction.api_request")
-
 def test_get_waypoint(mock_api: MagicMock, mock_db: MagicMock, response: dict | ApiError, correct_response_type: type, correct_response_value: space_trader_classes.Waypoint | None):
     """function to test the get_waypoint function of the API
 
@@ -199,6 +199,44 @@ def test_get_waypoint(mock_api: MagicMock, mock_db: MagicMock, response: dict | 
     mock_db.return_value = space_trader_classes.SpaceReset(1, "2026-11-01 00:00:00+00", "2026-11-08 13:00:00+00", "v2.3.0")
 
     res = api_interaction.get_waypoint("X1-DU81-BX1X")
+
+    # check results of the test
+    assert isinstance(res, correct_response_type)
+    if correct_response_value is None:
+        assert res is None
+    else:
+        assert vars(res) == vars(correct_response_value)
+
+
+@pytest.mark.parametrize(
+    "response, correct_response_type, correct_response_value",
+    [
+        (API_Sytem, space_trader_classes.System, space_trader_classes.System(1, "X1-DU81", "X1", "BLUE_STAR", 2509, -1272)),
+        (ApiError(500, "test1"), type(None), None),
+    ],
+    ids=["correct", "API ERROR"],
+)
+
+@patch("database_handler.current_reset")
+@patch("api_interaction.api_request")
+def test_get_system(mock_api: MagicMock, mock_db: MagicMock, response: dict | ApiError, correct_response_type: type, correct_response_value: space_trader_classes.System | None):
+    """function to test the get_system function of the API
+
+    Args:
+        mock_api (MagicMock): mocked API interface
+        mock_api (MagicMock): mockes DB interface
+        response (dict | ApiError): orginal API response
+        correct_response_type (type): the correct type
+        correct_response_value (space_trader_classes.System | None): the corrct value
+    """
+    if isinstance(response, Exception):
+        mock_api.side_effect = response
+    else:
+        mock_api.return_value = response
+
+    mock_db.return_value = space_trader_classes.SpaceReset(1, "2026-11-01 00:00:00+00", "2026-11-08 13:00:00+00", "v2.3.0")
+
+    res = api_interaction.get_system("X1-DU81", "Token")
 
     # check results of the test
     assert isinstance(res, correct_response_type)
