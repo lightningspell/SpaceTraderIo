@@ -189,12 +189,12 @@ def get_all_system(agent_token = os.getenv("SPACETRADER_ACCOUNT_KEY"), db_insert
         system = System(reset_id.reset_id, row['symbol'], row['sectorSymbol'],
                         row['type'], row['x'], row['y'])
         systems.append(system)
-        system.insert_into_db()
         if db_insert:
+            system.insert_into_db()
             get_all_waypoints_in_system(system.symbol, agent_token, True, reset_id.reset_id)
 
 
-    for page in range(1,max_pages):
+    for page in range(2,max_pages +1):
         try:
             body = api_request(
                 "Get", 
@@ -211,15 +211,13 @@ def get_all_system(agent_token = os.getenv("SPACETRADER_ACCOUNT_KEY"), db_insert
 
         data = body['data']
         for row in data:
-            system = System(reset_id, row['symbol'], row['sectorSymbol'],
+            system = System(reset_id.reset_id, row['symbol'], row['sectorSymbol'],
                             row['type'], row['x'], row['y'])
-
-            system.insert_into_db()
             systems.append(system)
             if db_insert:
+                system.insert_into_db()
                 get_all_waypoints_in_system(system.symbol, agent_token, True, reset_id.reset_id)
 
-            systems.append(system)
     return systems
 
 def get_all_waypoints_in_system(system_symbol: str, agent_token : str, db_insert : bool, reset_id : int):
