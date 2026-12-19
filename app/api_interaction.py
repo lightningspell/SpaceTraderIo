@@ -221,6 +221,17 @@ def get_all_system(agent_token = os.getenv("SPACETRADER_ACCOUNT_KEY"), db_insert
     return systems
 
 def get_all_waypoints_in_system(system_symbol: str, agent_token : str, db_insert : bool, reset_id : int):
+    """Retrieve all Waypoints in a certain System
+
+    Args:
+        system_symbol (str): The Symbol of the System
+        agent_token (str): The token of an Agent
+        db_insert (bool): True if the Waypoints should be added to the Database
+        reset_id (int): the id of the current Reset
+
+    Returns:
+        list(Waypoints): Returns a list of Waypoint in the Systemn
+    """
     try:
         ways = []
         body = api_request(

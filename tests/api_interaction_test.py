@@ -99,6 +99,302 @@ EXPECTED_SYSTEMS = [
     space_trader_classes.System(1, 'X1-KC37', 'X1', 'BLUE_STAR', 1952, 772),
 ]
 SPACE_RESET = space_trader_classes.SpaceReset(1, "2026-11-01 00:00:00+00", "2026-11-08 13:00:00+00", "v2.3.0")
+API_ALL_WAYPOINTS_IN_SYSTEM ={
+  "data": [
+    {
+      "symbol": "X1-DU81-BX1X",
+      "type": "GAS_GIANT",
+      "systemSymbol": "X1-DU81",
+      "x": 3,
+      "y": -17,
+      "orbitals": [
+        {
+          "symbol": "X1-DU81-XC2X"
+        },
+        {
+          "symbol": "X1-DU81-BX3F"
+        },
+        {
+          "symbol": "X1-DU81-CB4E"
+        },
+        {
+          "symbol": "X1-DU81-ZE5Z"
+        }
+      ],
+      "traits": [
+        {
+          "symbol": "TOXIC_ATMOSPHERE",
+          "name": "Toxic Atmosphere",
+          "description": "A waypoint with a poisonous atmosphere, necessitating the use of specialized equipment and technology to protect inhabitants and visitors from harmful substances."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-BX1X",
+        "submittedBy": "TAYSUUS-1A",
+        "submittedOn": "2026-12-17T17:37:23.386Z"
+      }
+    },
+    {
+      "symbol": "X1-DU81-AE6C",
+      "type": "GAS_GIANT",
+      "systemSymbol": "X1-DU81",
+      "x": 8,
+      "y": -40,
+      "orbitals": [
+        {
+          "symbol": "X1-DU81-DZ7C"
+        },
+        {
+          "symbol": "X1-DU81-XD8A"
+        }
+      ],
+      "traits": [
+        {
+          "symbol": "TOXIC_ATMOSPHERE",
+          "name": "Toxic Atmosphere",
+          "description": "A waypoint with a poisonous atmosphere, necessitating the use of specialized equipment and technology to protect inhabitants and visitors from harmful substances."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-AE6C",
+        "submittedBy": "TAYSUUS-1A",
+        "submittedOn": "2026-12-17T17:41:57.498Z"
+      }
+    },
+    {
+      "symbol": "X1-DU81-XX9Z",
+      "type": "GAS_GIANT",
+      "systemSymbol": "X1-DU81",
+      "x": -124,
+      "y": 392,
+      "orbitals": [
+        {
+          "symbol": "X1-DU81-X10X"
+        },
+        {
+          "symbol": "X1-DU81-A11D"
+        },
+        {
+          "symbol": "X1-DU81-A12F"
+        }
+      ],
+      "traits": [
+        {
+          "symbol": "CORROSIVE_ATMOSPHERE",
+          "name": "Corrosive Atmosphere",
+          "description": "A hostile environment with an atmosphere that can rapidly degrade materials and equipment, requiring advanced engineering solutions to ensure the safety and longevity of structures and vehicles."
+        },
+        {
+          "symbol": "VIBRANT_AURORAS",
+          "name": "Vibrant Auroras",
+          "description": "A celestial light show caused by the interaction of charged particles with the waypoint's atmosphere, creating a mesmerizing spectacle and attracting tourists from across the galaxy."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-XX9Z",
+        "submittedBy": "STEVE-UATB-B7",
+        "submittedOn": "2026-12-17T18:32:13.631Z"
+      }
+    },
+    {
+      "symbol": "X1-DU81-D13B",
+      "type": "JUMP_GATE",
+      "systemSymbol": "X1-DU81",
+      "x": 406,
+      "y": 197,
+      "orbitals": [],
+      "traits": [
+        {
+          "symbol": "UNCHARTED",
+          "name": "Uncharted",
+          "description": "An unexplored region of space, full of potential discoveries and hidden dangers."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": []
+    },
+    {
+      "symbol": "X1-DU81-D14A",
+      "type": "FUEL_STATION",
+      "systemSymbol": "X1-DU81",
+      "x": 209,
+      "y": 101,
+      "orbitals": [],
+      "traits": [
+        {
+          "symbol": "MARKETPLACE",
+          "name": "Marketplace",
+          "description": "A thriving center of commerce where traders from across the galaxy gather to buy, sell, and exchange goods."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-D14A",
+        "submittedBy": "FIRST-AGENT-34A",
+        "submittedOn": "2026-12-15T04:28:51.915Z"
+      }
+    },
+    {
+      "symbol": "X1-DU81-B15A",
+      "type": "ASTEROID",
+      "systemSymbol": "X1-DU81",
+      "x": -122,
+      "y": 361,
+      "orbitals": [],
+      "traits": [
+        {
+          "symbol": "COMMON_METAL_DEPOSITS",
+          "name": "Common Metal Deposits",
+          "description": "A waypoint rich in common metal ores like iron, copper, and aluminum, essential for construction and manufacturing."
+        },
+        {
+          "symbol": "EXPLOSIVE_GASES",
+          "name": "Explosive Gases",
+          "description": "A volatile environment filled with highly reactive gases, posing a constant risk to those who venture too close and offering opportunities for harvesting valuable materials such as hydrocarbons."
+        },
+        {
+          "symbol": "SHALLOW_CRATERS",
+          "name": "Shallow Craters",
+          "description": "Numerous shallow craters, offering easier access to sub-surface resources but also creating an uneven terrain that can complicate land-based activities."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-B15A",
+        "submittedBy": "FIRST-AGENT-34A",
+        "submittedOn": "2026-12-15T09:47:04.863Z"
+      }
+    },
+    {
+      "symbol": "X1-DU81-X16X",
+      "type": "ASTEROID",
+      "systemSymbol": "X1-DU81",
+      "x": -140,
+      "y": 295,
+      "orbitals": [],
+      "traits": [
+        {
+          "symbol": "COMMON_METAL_DEPOSITS",
+          "name": "Common Metal Deposits",
+          "description": "A waypoint rich in common metal ores like iron, copper, and aluminum, essential for construction and manufacturing."
+        },
+        {
+          "symbol": "DEEP_CRATERS",
+          "name": "Deep Craters",
+          "description": "Marked by deep, expansive craters, potentially formed by ancient meteor impacts. These formations may offer hidden resources but also pose challenges for mobility and construction."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-X16X",
+        "submittedBy": "FIRST-AGENT-34A",
+        "submittedOn": "2026-12-15T09:43:04.312Z"
+      }
+    },
+    {
+      "symbol": "X1-DU81-E17X",
+      "type": "ASTEROID",
+      "systemSymbol": "X1-DU81",
+      "x": -179,
+      "y": 297,
+      "orbitals": [],
+      "traits": [
+        {
+          "symbol": "COMMON_METAL_DEPOSITS",
+          "name": "Common Metal Deposits",
+          "description": "A waypoint rich in common metal ores like iron, copper, and aluminum, essential for construction and manufacturing."
+        },
+        {
+          "symbol": "UNSTABLE_COMPOSITION",
+          "name": "Unstable Composition",
+          "description": "A location with volatile geological composition, making it prone to frequent seismic activities and necessitating specialized construction techniques for long-term habitation or activity."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-E17X",
+        "submittedBy": "FIRST-AGENT-34A",
+        "submittedOn": "2026-12-15T09:40:18.343Z"
+      }
+    },
+    {
+      "symbol": "X1-DU81-E18B",
+      "type": "ASTEROID",
+      "systemSymbol": "X1-DU81",
+      "x": -311,
+      "y": 173,
+      "orbitals": [],
+      "traits": [
+        {
+          "symbol": "COMMON_METAL_DEPOSITS",
+          "name": "Common Metal Deposits",
+          "description": "A waypoint rich in common metal ores like iron, copper, and aluminum, essential for construction and manufacturing."
+        },
+        {
+          "symbol": "SHALLOW_CRATERS",
+          "name": "Shallow Craters",
+          "description": "Numerous shallow craters, offering easier access to sub-surface resources but also creating an uneven terrain that can complicate land-based activities."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-E18B",
+        "submittedBy": "FIRST-AGENT-34A",
+        "submittedOn": "2026-12-15T09:27:07.708Z"
+      }
+    },
+    {
+      "symbol": "X1-DU81-C19E",
+      "type": "ASTEROID",
+      "systemSymbol": "X1-DU81",
+      "x": -324,
+      "y": 214,
+      "orbitals": [],
+      "traits": [
+        {
+          "symbol": "COMMON_METAL_DEPOSITS",
+          "name": "Common Metal Deposits",
+          "description": "A waypoint rich in common metal ores like iron, copper, and aluminum, essential for construction and manufacturing."
+        }
+      ],
+      "isUnderConstruction": False,
+      "modifiers": [],
+      "chart": {
+        "waypointSymbol": "X1-DU81-C19E",
+        "submittedBy": "FIRST-AGENT-34A",
+        "submittedOn": "2026-12-15T09:30:59.500Z"
+      }
+    }
+  ],
+  "meta": {
+    "total": 39,
+    "page": 1,
+    "limit": 10
+  }
+}
+EXSPECTED_WAYPOINTS_IN_SYSTEM = [
+    space_trader_classes.Waypoint(1, 'X1-DU81-BX1X', 'X1-DU81', 'GAS_GIANT', 3, -17, [{'symbol': 'X1-DU81-XC2X'}, {'symbol': 'X1-DU81-BX3F'}, {'symbol': 'X1-DU81-CB4E'}, {'symbol': 'X1-DU81-ZE5Z'}]),
+    space_trader_classes.Waypoint(1, 'X1-DU81-AE6C', 'X1-DU81', 'GAS_GIANT', 8, -40, [{'symbol': 'X1-DU81-DZ7C'}, {'symbol': 'X1-DU81-XD8A'}]),
+    space_trader_classes.Waypoint(1, 'X1-DU81-XX9Z', 'X1-DU81', 'GAS_GIANT', -124, 392, [{'symbol': 'X1-DU81-X10X'}, {'symbol': 'X1-DU81-A11D'}, {'symbol': 'X1-DU81-A12F'}]),
+    space_trader_classes.Waypoint(1, 'X1-DU81-D13B', 'X1-DU81', 'JUMP_GATE', 406, 197, []),
+    space_trader_classes.Waypoint(1, 'X1-DU81-D14A', 'X1-DU81', 'FUEL_STATION', 209, 101, []),
+    space_trader_classes.Waypoint(1, 'X1-DU81-B15A', 'X1-DU81', 'ASTEROID', -122, 361, []),
+    space_trader_classes.Waypoint(1, 'X1-DU81-X16X', 'X1-DU81', 'ASTEROID', -140, 295, []),
+    space_trader_classes.Waypoint(1, 'X1-DU81-E17X', 'X1-DU81', 'ASTEROID', -179, 297, []),
+    space_trader_classes.Waypoint(1, 'X1-DU81-E18B', 'X1-DU81', 'ASTEROID', -311, 173, []),
+    space_trader_classes.Waypoint(1, 'X1-DU81-C19E', 'X1-DU81', 'ASTEROID', -324, 214, []),
+]
 
 # defines the test cases of the fowlings test function (uses parameters)
 @pytest.mark.parametrize(
@@ -323,8 +619,42 @@ def test_get_all_system(mock_api: MagicMock, mock_db: MagicMock, response: dict 
     mock_db.return_value = SPACE_RESET
 
     res = api_interaction.get_all_system()
+    
+    # check results of the test
+    assert isinstance(res, correct_response_type)
+    if correct_response_value is None:
+        assert res is None
+    else:
+        assert list(map(vars, res)) == list(map(vars, correct_response_value))
+
+@pytest.mark.parametrize(
+    "response, correct_response_type, correct_response_value",
+    [
+        (API_ALL_WAYPOINTS_IN_SYSTEM, list, EXSPECTED_WAYPOINTS_IN_SYSTEM),
+        (ApiError(500, "test1"), type(None), None),
+    ],
+    ids=["correct", "API ERROR"],
+)
+
+@patch("api_interaction.api_request")
+def test_get_all_waypoints_in_system(mock_api: MagicMock, response: dict | ApiError, correct_response_type: type, correct_response_value: list | None):
+    """function to test the get_all_Waypoints_in_system function of the API
+
+    Args:
+        mock_api (MagicMock): mocked API interface
+        response (dict | ApiError): orginal API response
+        correct_response_type (type): the correct type
+        correct_response_value (list | None): the corrct value
+    """
+    if isinstance(response, Exception):
+        mock_api.side_effect = response
+    else:
+        mock_api.return_value = response
+
+    res = api_interaction.get_all_waypoints_in_system("X1-DU81", "test", False, 1)
 
     # check results of the test
+    assert isinstance(res, correct_response_type)
     if correct_response_value is None:
         assert res is None
     else:
